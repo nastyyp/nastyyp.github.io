@@ -1,0 +1,166 @@
+/* Main website font */
+body {
+  font-family: Verdana, sans-serif;
+}
+
+/* Font for all headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: Georgia, serif !important;
+  color: #86efac !important;
+}
+
+/* Paragraph styles */
+p {
+  font-size: 18px;
+  line-height: 1.8 ;
+  color: #dddddd;
+  margin-bottom: 20px;
+}
+
+/* Contact form button */
+#send-message-button {
+  background-color: #fb923c;
+  color: #111111;
+  border: 2px solid #fb923c;
+  border-radius: 12px;
+  padding: 12px 30px;
+  font-weight: 700;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+/* Mouse over the button */
+#send-message-button:hover {
+  background-color: #fdba74;
+  transform: translateY(-3px);
+}
+
+/* While pressing the button */
+#send-message-button:active {
+  background-color: #f97316;
+  transform: scale(0.96);
+}
+
+/* Links in the main content */
+main a {
+  color: #fb923c;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* When the mouse is over a link */
+main a:hover {
+  color: #fdba74;
+  text-decoration-thickness: 2px;
+}
+
+/* Spacing around the three sections */
+.about,
+.resume,
+.portfolio {
+  margin-top: 24px;
+  margin-bottom: 40px;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+
+/* Content blocks in About, Resume, and Portfolio */
+.about > .container,
+.resume > .container,
+.portfolio > .container {
+  background-color: #151515;
+  border: 1px solid #fb923c;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(251, 146, 60, 0.15);
+}
+
+/* Navigation bar */
+#navmenu {
+  background-color: #1c1c1c;
+  border: 1px solid #fb923c;
+  border-radius: 12px;
+  padding: 8px 16px;
+}
+
+/* Back-to-top control */
+#scroll-top {
+  background-color: #fb923c;
+  border-radius: 12px;
+  width: 50px;
+  height: 50px;
+  box-shadow: 0 4px 12px rgba(251, 146, 60, 0.4);
+}
+
+#scroll-top i {
+  color: #111111;
+}
+
+#scroll-top:hover {
+  background-color: #fdba74;
+}
+
+/* Main lists */
+.custom-list {
+  padding-left: 30px;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.custom-list li {
+  margin-bottom: 10px;
+}
+
+/* Unordered list: orange diamonds */
+ul.custom-list > li::marker {
+  content: "◆ ";
+  color: #fb923c;
+}
+
+/* Ordered list: orange numbers */
+ol.custom-list > li::marker {
+  content: counter(list-item) ") ";
+  color: #fb923c;
+  font-weight: bold;
+}
+
+/* Separate style for the nested list */
+.custom-list ul {
+  margin-top: 10px;
+  padding-left: 25px;
+  font-size: 16px;
+  color: #cccccc;
+}
+
+.custom-list ul > li::marker {
+  content: "→ ";
+  color: #86efac;
+}
+
+/* Table cells */
+#services .table th,
+#services .table td {
+  padding: 14px;
+  text-align: center;
+  vertical-align: middle;
+  background-color: #151515;
+  color: #dddddd;
+  border-color: #555555;
+}
+
+/* Header row */
+#services .table thead th {
+  background-color: #fb923c;
+  color: #111111;
+  font-weight: bold;
+}
+
+/* Zebra style: alternate row colours */
+#services .table tbody tr:nth-child(even) td {
+  background-color: #292929;
+}
+
+/* Highlight a row on hover */
+#services .table tbody tr:hover td {
+  background-color: #4a2c16;
+}
